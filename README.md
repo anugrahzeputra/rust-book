@@ -6,7 +6,7 @@ Repositori ini berisi kode sumber dari buku "The Rust Programming Language".
 
 [Buku ini tersedia dalam bentuk fisik dari No Starch Press][nostarch].
 
-[nostarch]: https://nostarch.com/rust-programming-language-2nd-edition
+[nostarch]: https://nostarch.com/rust-programming-language-3e
 
 Kita juga bisa membaca buku ini secara gratis online. Silakan lihat buku yang disertakan dengan rilis Rust [stable], [beta], atau [nightly] terbaru. Perlu diketahui bahwa masalah pada versi-versi tersebut mungkin sudah diperbaiki di repositori ini, karena rilis-rilis tersebut jarang diperbarui.
 
@@ -17,6 +17,16 @@ Kita juga bisa membaca buku ini secara gratis online. Silakan lihat buku yang di
 Lihat bagian [releases] untuk mengunduh kode dari semua daftar kode yang muncul di buku ini.
 
 [releases]: https://github.com/rust-lang/book/releases
+
+## Status Pengembangan
+
+Sejak edisi cetak ke-3 *The Rust Programming Language*, kami menganggap buku ini sudah lengkap dalam mencakup topik-topik penting Rust. Berkat jaminan kompatibilitas ke belakang (*backwards compatibility*) Rust, semua contoh kode dalam buku yang dapat dikompilasi akan tetap bisa dikompilasi selama `Cargo.toml` kita mencantumkan `edition = "2024"`.
+
+Oleh karena itu, saat ini kami menjeda penerimaan *issue* dan *pull request* baru. [Seperti halnya Donald Knuth](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html), kami menerima lonjakan laporan dan membutuhkan waktu untuk mengejar ketertinggalan secara bertahap.
+
+Semua *issue* atau *pull request* yang diajukan akan ditutup otomatis, kecuali akun pengirimnya berada di organisasi GitHub `rust-lang` atau *issue* tersebut ditujukan untuk terjemahan. *Issue* untuk terjemahan buku dikecualikan agar para penerjemah dapat terus saling menemukan satu sama lain.
+
+Jika Rust membuat perubahan atau penambahan besar, kami akan mengevaluasi kembali jeda ini pada saat itu. Kami akan tetap memperbarui output compiler pada edisi *online* buku ini di setiap rilis stabil Rust.
 
 ## Persyaratan
 
@@ -69,16 +79,6 @@ Untuk menjalankan tes:
 $ cd packages/trpl
 $ mdbook test --library-path packages/trpl/target/debug/deps
 ```
-
-## Berkontribusi
-
-Kami sangat senang menerima bantuan kita! Silakan lihat [CONTRIBUTING.md][contrib] untuk mempelajari jenis kontribusi yang kami cari.
-
-[contrib]: https://github.com/rust-lang/book/blob/main/CONTRIBUTING.md
-
-Karena buku ini [dicetak][nostarch], dan karena kami ingin menjaga versi online tetap dekat dengan versi cetak jika memungkinkan, proses penanganan masalah atau pull request mungkin memakan waktu lebih lama dari biasanya.
-
-Sejauh ini, kami melakukan revisi besar bersamaan dengan [Edisi Rust](https://doc.rust-lang.org/edition-guide/). Di antara revisi besar tersebut, kami hanya akan memperbaiki error. Jika masalah atau pull request kita tidak secara khusus memperbaiki error, mungkin baru akan ditangani saat revisi besar berikutnya: harap bersabar karena bisa memakan waktu berbulan-bulan atau bertahun-tahun. Terima kasih atas kesabaran kita!
 
 ### Terjemahan
 
